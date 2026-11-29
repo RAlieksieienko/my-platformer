@@ -33,7 +33,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private SpriteRenderer spriteRenderer;
 
     [Header("Зворотний звʼязок")]
-    [SerializeField, Range(1f, 20f)] private float hardLandingSpeed = 9f;
+    [SerializeField, Range(1f, 40f)] private float hardLandingSpeed = 24f;
     [SerializeField, Range(0.02f, 0.1f)] private float hitStopDuration = 0.05f;
     [SerializeField] private HitStop hitStop;
 

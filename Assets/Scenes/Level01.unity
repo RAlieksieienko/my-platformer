@@ -2729,7 +2729,7 @@ MonoBehaviour:
   jumpBufferTime: 0.15
   animator: {fileID: 1432993927}
   spriteRenderer: {fileID: 1432993926}
-  hardLandingSpeed: 9
+  hardLandingSpeed: 24
   hitStopDuration: 0.05
   hitStop: {fileID: 1628993217}
   source: {fileID: 1432993929}
