@@ -1,5 +1,9 @@
 using UnityEngine;
 
+// Cinemachine Brain рухає камеру в LateUpdate з порядком 0.
+// Великий порядок гарантує, що фон рахується ПІСЛЯ камери в тому ж кадрі —
+// інакше він відстає на кадр і тремтить під час руху
+[DefaultExecutionOrder(1000)]
 public class ParallaxLayer : MonoBehaviour
 {
     [Tooltip("0 = шар стоїть нерухомо, 1 = рухається разом із камерою")]
