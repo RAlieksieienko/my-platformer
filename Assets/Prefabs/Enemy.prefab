@@ -257,6 +257,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4096
   audioSource: {fileID: 8616254625918577026}
+  projectilePrefab: {fileID: 4651148827397710022, guid: 9512fdd735f3fcf4a8f710b00a1a18df, type: 3}
 --- !u!114 &6817146229740113956
 MonoBehaviour:
   m_ObjectHideFlags: 0
