@@ -13,6 +13,11 @@ public class Checkpoint : MonoBehaviour
         if (!other.TryGetComponent<PlayerRespawn>(out var respawn)) return;
 
         respawn.SetCheckpoint(transform.position);
+
+        // Контрольна точка — природний момент зберегтися:
+        // гравець щойно чогось досяг, і саме це не можна втратити
+        SaveSystem.Save(GameProgress.ToData());
+
         if (flag != null && activeSprite != null) flag.sprite = activeSprite;
     }
 }
